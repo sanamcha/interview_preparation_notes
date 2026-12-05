@@ -1,0 +1,466 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 9 /Kids [6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R 18 0 R 20 0 R 22 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 4264 >>
+stream
+0.12 0.15 0.19 rg BT /F2 9 Tf 46 758 Td (JAVA INTERVIEW PREPARATION) Tj ET
+0.7 G 46 746 m 566 746 l S
+0.12 0.15 0.19 rg BT /F1 9 Tf 548 30 Td (1) Tj ET
+0.12 0.15 0.19 rg BT /F2 25 Tf 46 721 Td (Top 50 Java interview questions) Tj ET
+0.12 0.15 0.19 rg BT /F1 12 Tf 46 695 Td (Answers, examples, and eight coding solutions) Tj ET
+0.12 0.15 0.19 rg BT /F2 17 Tf 46 667 Td (Java fundamentals) Tj ET
+0.12 0.15 0.19 rg BT /F2 11 Tf 46 632 Td (1. What is the difference between the JDK, JRE, and JVM?) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 617 Td (The JVM executes Java bytecode. The JRE includes the JVM and runtime libraries. The JDK) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 602 Td (adds development tools such as the compiler. For example, javac Main.java compiles source) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 587 Td (code, and java Main launches it.) Tj ET
+0.12 0.15 0.19 rg BT /F2 11 Tf 46 561 Td (2. Why is Java platform independent?) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 546 Td (Java source typically compiles to bytecode that can run on a compatible JVM. A class file) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 531 Td (compiled on macOS can run on Linux if its class-file version is supported and its) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 516 Td (dependencies are available.) Tj ET
+0.12 0.15 0.19 rg BT /F2 11 Tf 46 490 Td (3. What is the difference between primitive and reference types?) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 475 Td (A primitive variable stores a value. A reference variable refers to an object or holds) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 460 Td (null. For example, int count = 5 stores a number, while String name = "Sam" refers to a) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 445 Td (String object. Two reference variables can refer to the same object.) Tj ET
+0.12 0.15 0.19 rg BT /F2 11 Tf 46 419 Td (4. What are boxing and unboxing?) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 404 Td (Boxing converts a primitive to its wrapper type. Unboxing extracts the primitive value.) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 389 Td (Integer boxed = 10 boxes an int, and int value = boxed unboxes it. Unboxing null throws) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 374 Td (NullPointerException.) Tj ET
+0.12 0.15 0.19 rg BT /F2 11 Tf 46 348 Td (5. Is Java pass-by-value or pass-by-reference?) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 333 Td (Java always passes arguments by value. For objects the copied value is a reference. A) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 318 Td (method can call list.add\("Java"\) to change the caller's list. Reassigning its local list) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 303 Td (parameter leaves the caller's reference unchanged.) Tj ET
+0.12 0.15 0.19 rg BT /F2 11 Tf 46 277 Td (6. What does static mean?) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 262 Td (A static member belongs to the class. For example, Math.max\(3, 7\) can be called without) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 247 Td (creating an object. A static method needs an object reference to access instance fields.) Tj ET
+0.12 0.15 0.19 rg BT /F2 11 Tf 46 221 Td (7. What does final mean?) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 206 Td (A final variable can be assigned once, a final method cannot be overridden, and a final) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 191 Td (class cannot be subclassed. A final List<String> can still accept names.add\("Sam"\) because) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 176 Td (its reference stays fixed while its contents change.) Tj ET
+0.12 0.15 0.19 rg BT /F2 11 Tf 46 150 Td (8. What are Java's access modifiers?) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 135 Td (Public members are available wherever the declaring type is accessible. Protected members) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 120 Td (are accessible in the same package and to subclasses, with restrictions across packages.) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 105 Td (Package-private members use no modifier and are accessible in the same package. Private) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 90 Td (members can be accessed within the declaring class and its enclosing or nested classes. A) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 75 Td (BankAccount can keep balance private and expose a public deposit\(\) method.) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 4470 >>
+stream
+0.12 0.15 0.19 rg BT /F2 9 Tf 46 758 Td (JAVA INTERVIEW PREPARATION) Tj ET
+0.7 G 46 746 m 566 746 l S
+0.12 0.15 0.19 rg BT /F1 9 Tf 548 30 Td (2) Tj ET
+0.12 0.15 0.19 rg BT /F2 11 Tf 46 721 Td (9. What is the difference between a class and an object?) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 706 Td (A class defines state and behavior. An object is an instance with its own state. Two calls) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 691 Td (to new Car\(\) create two cars that can have different speeds.) Tj ET
+0.12 0.15 0.19 rg BT /F2 11 Tf 46 665 Td (10. What is the difference between instance and static members?) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 650 Td (Each object has its own instance fields. Static fields are shared by instances of the same) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 635 Td (loaded class. An Employee can have an instance name and a static employeeCount updated by) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 620 Td (the constructor.) Tj ET
+0.12 0.15 0.19 rg BT /F2 17 Tf 46 594 Td (Object-oriented programming) Tj ET
+0.12 0.15 0.19 rg BT /F2 11 Tf 46 559 Td (11. What are the four pillars of OOP?) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 544 Td (Encapsulation controls access to state. Abstraction exposes useful behavior. Inheritance) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 529 Td (lets a subclass extend a superclass. Polymorphism lets a common type support different) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 514 Td (implementations. A Payment interface can expose pay\(\), with different implementations for) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 499 Td (cards and bank transfers.) Tj ET
+0.12 0.15 0.19 rg BT /F2 11 Tf 46 473 Td (12. What is the difference between overloading and overriding?) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 458 Td (Overloading uses the same method name with different parameter lists, such as print\(int x\)) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 443 Td (and print\(String x\). Overriding supplies a subclass implementation for an inherited) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 428 Td (instance method, such as Dog.speak\(\) overriding Animal.speak\(\).) Tj ET
+0.12 0.15 0.19 rg BT /F2 11 Tf 46 402 Td (13. What is the difference between an abstract class and an interface?) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 387 Td (An abstract class suits related types that share state or implementation. An interface) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 372 Td (defines a capability multiple types can implement. Vehicle could be an abstract class with) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 357 Td (a speed field, while both a phone and an electric car could implement Chargeable.) Tj ET
+0.12 0.15 0.19 rg BT /F2 11 Tf 46 331 Td (14. What is a constructor?) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 316 Td (A constructor initializes a new object. It has the class name and no return type.) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 301 Td (Person\(String name\) { this.name = name; } sets the name when you call new Person\("Sam"\).) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 286 Td (The compiler supplies a default no-argument constructor only when the class declares no) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 271 Td (constructors.) Tj ET
+0.12 0.15 0.19 rg BT /F2 11 Tf 46 245 Td (15. What is the difference between this and super?) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 230 Td (this refers to the current object, as in this.name = name. super accesses superclass) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 215 Td (behavior. super.speak\(\) calls the superclass method, and super\(name\) calls a superclass) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 200 Td (constructor.) Tj ET
+0.12 0.15 0.19 rg BT /F2 11 Tf 46 174 Td (16. What is runtime polymorphism?) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 159 Td (Java chooses an overridden instance method based on the actual object's type. If Animal pet) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 144 Td (= new Dog\(\), pet.speak\(\) calls the Dog implementation when Dog overrides speak\(\).) Tj ET
+0.12 0.15 0.19 rg BT /F2 11 Tf 46 118 Td (17. What is the difference between inheritance and composition?) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 103 Td (Inheritance models an is-a relationship, as in Dog extends Animal. Composition models a) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 88 Td (has-a relationship, as in a Car with an Engine field. Composition lets you change the) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 73 Td (engine implementation independently.) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 4211 >>
+stream
+0.12 0.15 0.19 rg BT /F2 9 Tf 46 758 Td (JAVA INTERVIEW PREPARATION) Tj ET
+0.7 G 46 746 m 566 746 l S
+0.12 0.15 0.19 rg BT /F1 9 Tf 548 30 Td (3) Tj ET
+0.12 0.15 0.19 rg BT /F2 11 Tf 46 721 Td (18. How do you create an immutable class?) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 706 Td (Initialize state in the constructor, use private final fields, prevent subclasses from) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 691 Td (changing behavior, and protect mutable fields. A final class can store a List<String> using) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 676 Td (List.copyOf\(items\). Mutable elements would require additional protection.) Tj ET
+0.12 0.15 0.19 rg BT /F2 11 Tf 46 650 Td (19. Can Java support multiple inheritance?) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 635 Td (A class can extend one superclass and implement multiple interfaces. For example, Report) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 620 Td (can implement Printable and Exportable. When unrelated interfaces provide the same default) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 605 Td (method, the class must resolve the conflict by overriding it.) Tj ET
+0.12 0.15 0.19 rg BT /F2 11 Tf 46 579 Td (20. Can you overload and override static methods?) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 564 Td (You can overload static methods. A subclass static method with the same signature as an) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 549 Td (accessible superclass static method hides it. Animal.type\(\) and Dog.type\(\) call their) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 534 Td (respective implementations.) Tj ET
+0.12 0.15 0.19 rg BT /F2 17 Tf 46 508 Td (Strings, equality, and exceptions) Tj ET
+0.12 0.15 0.19 rg BT /F2 11 Tf 46 473 Td (21. What is the difference between == and .equals\(\)?) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 458 Td (For primitives, == compares values. For objects, == checks reference identity and .equals\(\)) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 443 Td (follows the class's equality rules. Two separately created new String\("Java"\) objects) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 428 Td (compare false with == and true with .equals\(\).) Tj ET
+0.12 0.15 0.19 rg BT /F2 11 Tf 46 402 Td (22. Why override hashCode\(\) when you override equals\(\)?) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 387 Td (Equal objects must have the same hash code. If Employee equality uses employeeId, hashing) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 372 Td (should also use that ID so a HashSet can find duplicates. Unequal objects may share a hash) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 357 Td (code.) Tj ET
+0.12 0.15 0.19 rg BT /F2 11 Tf 46 331 Td (23. What is the String pool?) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 316 Td (The String pool reuses interned strings. String a = "Java" and String b = "Java" refer to) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 301 Td (the same pooled literal. Use a.equals\(b\) to compare text.) Tj ET
+0.12 0.15 0.19 rg BT /F2 11 Tf 46 275 Td (24. Why is String immutable?) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 260 Td (Immutability lets strings be shared safely and keeps map keys stable. After String b =) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 245 Td (a.concat\(" World"\), b contains the combined text and a keeps its original value.) Tj ET
+0.12 0.15 0.19 rg BT /F2 11 Tf 46 219 Td (25. How do String, StringBuilder, and StringBuffer differ?) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 204 Td (String is immutable. StringBuilder is mutable and works well for repeated edits within one) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 189 Td (thread. StringBuffer is mutable and synchronizes individual operations. For example, append) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 174 Td (report rows to a StringBuilder and call toString\(\) once.) Tj ET
+0.12 0.15 0.19 rg BT /F2 11 Tf 46 148 Td (26. How do checked and unchecked exceptions differ?) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 133 Td (Checked exceptions must be caught or declared. Unchecked exceptions have no such) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 118 Td (requirement. File reading can throw IOException, while Integer.parseInt\("abc"\) can throw) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 103 Td (the unchecked NumberFormatException.) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 13 0 R >>
+endobj
+13 0 obj
+<< /Length 4378 >>
+stream
+0.12 0.15 0.19 rg BT /F2 9 Tf 46 758 Td (JAVA INTERVIEW PREPARATION) Tj ET
+0.7 G 46 746 m 566 746 l S
+0.12 0.15 0.19 rg BT /F1 9 Tf 548 30 Td (4) Tj ET
+0.12 0.15 0.19 rg BT /F2 11 Tf 46 721 Td (27. How do try, catch, and finally work?) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 706 Td (try contains code that may fail, catch handles matching exceptions, and finally normally) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 691 Td (runs when control leaves the block. For example, catch \(NumberFormatException e\) can handle) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 676 Td (invalid input. Try-with-resources automatically closes resources such as files.) Tj ET
+0.12 0.15 0.19 rg BT /F2 11 Tf 46 650 Td (28. How do throw and throws differ?) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 635 Td (throw raises a specific exception, as in throw new IllegalArgumentException\("Amount must be) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 620 Td (positive"\). throws declares exceptions that may propagate, as in void load\(\) throws) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 605 Td (IOException.) Tj ET
+0.12 0.15 0.19 rg BT /F2 17 Tf 46 579 Td (Collections and generics) Tj ET
+0.12 0.15 0.19 rg BT /F2 11 Tf 46 544 Td (29. How do List, Set, and Map differ?) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 529 Td (A List maintains an ordered sequence and allows duplicates. A Set stores unique elements. A) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 514 Td (Map associates unique keys with values. Use a List for order history, a Set for unique) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 499 Td (email addresses, and a Map to look up users by ID.) Tj ET
+0.12 0.15 0.19 rg BT /F2 11 Tf 46 473 Td (30. How do ArrayList and LinkedList differ?) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 458 Td (ArrayList uses a resizable array and provides constant-time indexed access. LinkedList uses) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 443 Td (linked nodes and traverses them for indexed access. Use ArrayList for frequent get\(index\)) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 428 Td (calls. ArrayDeque is a common choice for a queue.) Tj ET
+0.12 0.15 0.19 rg BT /F2 11 Tf 46 402 Td (31. How does HashMap work?) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 387 Td (HashMap uses a key's hash to locate a bucket and equality to find the key. map.put\("CA",) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 372 Td ("California"\) stores a value that map.get\("CA"\) retrieves. Lookup and insertion are) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 357 Td (typically constant time with well-distributed hashes.) Tj ET
+0.12 0.15 0.19 rg BT /F2 11 Tf 46 331 Td (32. How do HashMap, LinkedHashMap, and TreeMap differ?) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 316 Td (HashMap gives no iteration-order guarantee. LinkedHashMap preserves insertion order by) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 301 Td (default. TreeMap sorts keys by natural order or a comparator. Use TreeMap to display dates) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 286 Td (in chronological order.) Tj ET
+0.12 0.15 0.19 rg BT /F2 11 Tf 46 260 Td (33. How does HashSet prevent duplicates?) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 245 Td (HashSet uses hashing and equality to determine whether an element is already present.) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 230 Td (Adding "Java" twice leaves one entry, and the second add\(\) returns false. Keep fields used) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 215 Td (for equality and hashing stable while the object is in the set.) Tj ET
+0.12 0.15 0.19 rg BT /F2 11 Tf 46 189 Td (34. How do Comparable and Comparator differ?) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 174 Td (Comparable defines natural ordering. Comparator defines a separately supplied ordering.) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 159 Td (employees.sort\(Comparator.comparing\(Employee::getName\)\) sorts by name. Another comparator) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 144 Td (can sort by salary.) Tj ET
+0.12 0.15 0.19 rg BT /F2 11 Tf 46 118 Td (35. What are generics and why use them?) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 103 Td (Generics let classes and methods work with different types while keeping compile-time type) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 88 Td (checks. A List<String> accepts strings and returns strings from get\(\) without a cast.) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 73 Td (Adding an integer causes a compile-time error.) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 15 0 R >>
+endobj
+15 0 obj
+<< /Length 3980 >>
+stream
+0.12 0.15 0.19 rg BT /F2 9 Tf 46 758 Td (JAVA INTERVIEW PREPARATION) Tj ET
+0.7 G 46 746 m 566 746 l S
+0.12 0.15 0.19 rg BT /F1 9 Tf 548 30 Td (5) Tj ET
+0.12 0.15 0.19 rg BT /F2 11 Tf 46 721 Td (36. How do ? extends T and ? super T differ?) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 706 Td (Use ? extends T to read values as T, and ? super T to add values of type T. A List<?) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 691 Td (extends Number> can be read as Numbers. A List<? super Integer> can accept an Integer.) Tj ET
+0.12 0.15 0.19 rg BT /F2 17 Tf 46 665 Td (Lambdas, streams, concurrency, and the JVM) Tj ET
+0.12 0.15 0.19 rg BT /F2 11 Tf 46 630 Td (37. What is a lambda expression?) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 615 Td (A lambda supplies behavior for a functional interface, which has one abstract method.) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 600 Td (Predicate<String> longWord = word -> word.length\(\) > 5; defines a test that can be called) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 585 Td (with longWord.test\("banana"\).) Tj ET
+0.12 0.15 0.19 rg BT /F2 11 Tf 46 559 Td (38. What is a Stream, and how do filter\(\) and map\(\) differ?) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 544 Td (A stream processes elements through a pipeline. filter\(\) keeps matching elements, and map\(\)) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 529 Td (transforms elements. names.stream\(\).filter\(n ->) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 514 Td (n.startsWith\("S"\)\).map\(String::toUpperCase\).toList\(\) keeps names starting with S and) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 499 Td (converts them to uppercase. The terminal operation toList\(\) triggers processing.) Tj ET
+0.12 0.15 0.19 rg BT /F2 11 Tf 46 473 Td (39. What is Optional?) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 458 Td (Optional<T> represents a value that can be present or absent.) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 443 Td (findUser\(id\).map\(User::getName\).orElse\("Guest"\) returns the user's name when available and) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 428 Td ("Guest" otherwise.) Tj ET
+0.12 0.15 0.19 rg BT /F2 11 Tf 46 402 Td (40. How do synchronized and volatile differ?) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 387 Td (synchronized provides mutual exclusion and visibility when threads use the same lock.) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 372 Td (volatile provides visibility for reads and writes to a field. A volatile boolean running) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 357 Td (can signal a worker to stop. Use synchronization or AtomicInteger for count++ because it) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 342 Td (consists of multiple operations.) Tj ET
+0.12 0.15 0.19 rg BT /F2 11 Tf 46 316 Td (41. What are Runnable, Callable, and ExecutorService?) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 301 Td (Runnable represents work without a return value. Callable<T> returns a result and can throw) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 286 Td (a checked exception. ExecutorService manages task execution. Future<Integer> result =) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 271 Td (pool.submit\(\(\) -> 2 + 3\); submits work whose result can be retrieved with result.get\(\).) Tj ET
+0.12 0.15 0.19 rg BT /F2 11 Tf 46 245 Td (42. What are stack memory, heap memory, and garbage collection?) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 230 Td (Each thread has a stack with frames for active method calls. The heap holds objects and) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 215 Td (arrays. Garbage collection reclaims memory from unreachable objects. A local variable can) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 200 Td (hold a reference in a stack frame to a list object on the heap.) Tj ET
+0.12 0.15 0.19 rg BT /F2 17 Tf 46 174 Td (Coding questions) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 150 Td (Place the methods inside a class and add import java.util.*; at the top of the source file.) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 135 Td (Space complexity refers to extra space.) Tj ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 17 0 R >>
+endobj
+17 0 obj
+<< /Length 3156 >>
+stream
+0.12 0.15 0.19 rg BT /F2 9 Tf 46 758 Td (JAVA INTERVIEW PREPARATION) Tj ET
+0.7 G 46 746 m 566 746 l S
+0.12 0.15 0.19 rg BT /F1 9 Tf 548 30 Td (6) Tj ET
+0.12 0.15 0.19 rg BT /F2 11 Tf 46 721 Td (43. How do you reverse a string without a built-in reverse method?) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 706 Td (Walk backward and append each character. reverse\("Java"\) returns "avaJ".) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 691 Td (static String reverse\(String text\) {) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 680 Td (    StringBuilder result = new StringBuilder\(text.length\(\)\);) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 669 Td (    for \(int i = text.length\(\) - 1; i >= 0; i--\) {) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 658 Td (        result.append\(text.charAt\(i\)\);) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 647 Td (    }) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 636 Td (    return result.toString\(\);) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 625 Td (}) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 614 Td (O\(n\) time and O\(n\) space. For supplementary Unicode characters such as many emoji, iterate) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 599 Td (by code point.) Tj ET
+0.12 0.15 0.19 rg BT /F2 11 Tf 46 573 Td (44. How do you check whether a string is a palindrome?) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 558 Td (Use two pointers. Skip spaces and punctuation, then compare letters and digits without) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 543 Td (regard to case. "A man, a plan, a canal: Panama" returns true.) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 528 Td (static boolean isPalindrome\(String text\) {) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 517 Td (    int left = 0;) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 506 Td (    int right = text.length\(\) - 1;) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 495 Td (    while \(left < right\) {) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 484 Td (        char first = text.charAt\(left\);) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 473 Td (        char last = text.charAt\(right\);) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 462 Td (        if \(!Character.isLetterOrDigit\(first\)\) {) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 451 Td (            left++;) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 440 Td (        } else if \(!Character.isLetterOrDigit\(last\)\) {) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 429 Td (            right--;) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 418 Td (        } else {) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 407 Td (            if \(Character.toLowerCase\(first\) != Character.toLowerCase\(last\)\) {) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 396 Td (                return false;) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 385 Td (            }) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 374 Td (            left++;) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 363 Td (            right--;) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 352 Td (        }) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 341 Td (    }) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 330 Td (    return true;) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 319 Td (}) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 308 Td (O\(n\) time and O\(1\) space.) Tj ET
+endstream
+endobj
+18 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 19 0 R >>
+endobj
+19 0 obj
+<< /Length 4075 >>
+stream
+0.12 0.15 0.19 rg BT /F2 9 Tf 46 758 Td (JAVA INTERVIEW PREPARATION) Tj ET
+0.7 G 46 746 m 566 746 l S
+0.12 0.15 0.19 rg BT /F1 9 Tf 548 30 Td (7) Tj ET
+0.12 0.15 0.19 rg BT /F2 11 Tf 46 721 Td (45. How do you check whether two strings are anagrams?) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 706 Td (Count letters in the first string and subtract letters in the second. This version assumes) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 691 Td (lowercase English letters. "listen" and "silent" return true.) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 676 Td (static boolean areAnagrams\(String first, String second\) {) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 665 Td (    if \(first.length\(\) != second.length\(\)\) {) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 654 Td (        return false;) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 643 Td (    }) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 632 Td (    int[] counts = new int[26];) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 621 Td (    for \(int i = 0; i < first.length\(\); i++\) {) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 610 Td (        counts[first.charAt\(i\) - 'a']++;) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 599 Td (        counts[second.charAt\(i\) - 'a']--;) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 588 Td (    }) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 577 Td (    for \(int count : counts\) {) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 566 Td (        if \(count != 0\) {) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 555 Td (            return false;) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 544 Td (        }) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 533 Td (    }) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 522 Td (    return true;) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 511 Td (}) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 500 Td (O\(n\) time and O\(1\) space for the fixed alphabet.) Tj ET
+0.12 0.15 0.19 rg BT /F2 11 Tf 46 474 Td (46. How do you find the first non-repeating character?) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 459 Td (Count characters, then scan again for the first count of one. "swiss" returns index 1,) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 444 Td (where the character is 'w'. Return -1 when none qualifies.) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 429 Td (static int firstUniqueIndex\(String text\) {) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 418 Td (    Map<Character, Integer> counts = new HashMap<>\(\);) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 407 Td (    for \(int i = 0; i < text.length\(\); i++\) {) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 396 Td (        char ch = text.charAt\(i\);) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 385 Td (        counts.put\(ch, counts.getOrDefault\(ch, 0\) + 1\);) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 374 Td (    }) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 363 Td (    for \(int i = 0; i < text.length\(\); i++\) {) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 352 Td (        if \(counts.get\(text.charAt\(i\)\) == 1\) {) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 341 Td (            return i;) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 330 Td (        }) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 319 Td (    }) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 308 Td (    return -1;) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 297 Td (}) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 286 Td (O\(n\) expected time and O\(k\) space for k distinct characters.) Tj ET
+0.12 0.15 0.19 rg BT /F2 11 Tf 46 260 Td (47. How do you remove duplicates while preserving order?) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 245 Td (A LinkedHashSet keeps unique values in their first-seen order. [3, 1, 3, 2, 1] becomes [3,) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 230 Td (1, 2].) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 215 Td (static List<Integer> removeDuplicates\(List<Integer> values\) {) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 204 Td (    Set<Integer> unique = new LinkedHashSet<>\(values\);) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 193 Td (    return new ArrayList<>\(unique\);) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 182 Td (}) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 171 Td (O\(n\) expected time and O\(k\) space for k distinct values.) Tj ET
+endstream
+endobj
+20 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 21 0 R >>
+endobj
+21 0 obj
+<< /Length 3310 >>
+stream
+0.12 0.15 0.19 rg BT /F2 9 Tf 46 758 Td (JAVA INTERVIEW PREPARATION) Tj ET
+0.7 G 46 746 m 566 746 l S
+0.12 0.15 0.19 rg BT /F1 9 Tf 548 30 Td (8) Tj ET
+0.12 0.15 0.19 rg BT /F2 11 Tf 46 721 Td (48. How do you solve Two Sum?) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 706 Td (Store each number and its index as you scan. Before inserting the current number, check for) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 691 Td (its complement to avoid reusing an index. For [2, 7, 11, 15] and target 9, the result is) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 676 Td ([0, 1].) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 661 Td (static int[] twoSum\(int[] numbers, int target\) {) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 650 Td (    Map<Integer, Integer> seen = new HashMap<>\(\);) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 639 Td (    for \(int i = 0; i < numbers.length; i++\) {) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 628 Td (        int needed = target - numbers[i];) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 617 Td (        Integer previousIndex = seen.get\(needed\);) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 606 Td (        if \(previousIndex != null\) {) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 595 Td (            return new int[] {previousIndex, i};) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 584 Td (        }) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 573 Td (        seen.put\(numbers[i], i\);) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 562 Td (    }) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 551 Td (    return new int[0];) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 540 Td (}) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 529 Td (O\(n\) expected time and O\(n\) space.) Tj ET
+0.12 0.15 0.19 rg BT /F2 11 Tf 46 503 Td (49. How do you find the longest substring without repeats?) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 488 Td (Use a sliding window and track the last index of each character. When a repeat is inside) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 473 Td (the window, move its left edge past the previous occurrence. "abcabcbb" returns 3.) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 458 Td (static int longestUniqueSubstring\(String text\) {) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 447 Td (    Map<Character, Integer> lastSeen = new HashMap<>\(\);) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 436 Td (    int left = 0;) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 425 Td (    int longest = 0;) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 414 Td (    for \(int right = 0; right < text.length\(\); right++\) {) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 403 Td (        char ch = text.charAt\(right\);) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 392 Td (        Integer previousIndex = lastSeen.put\(ch, right\);) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 381 Td (        if \(previousIndex != null && previousIndex >= left\) {) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 370 Td (            left = previousIndex + 1;) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 359 Td (        }) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 348 Td (        longest = Math.max\(longest, right - left + 1\);) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 337 Td (    }) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 326 Td (    return longest;) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 315 Td (}) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 304 Td (O\(n\) expected time and O\(k\) space for k distinct characters.) Tj ET
+endstream
+endobj
+22 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 23 0 R >>
+endobj
+23 0 obj
+<< /Length 2404 >>
+stream
+0.12 0.15 0.19 rg BT /F2 9 Tf 46 758 Td (JAVA INTERVIEW PREPARATION) Tj ET
+0.7 G 46 746 m 566 746 l S
+0.12 0.15 0.19 rg BT /F1 9 Tf 548 30 Td (9) Tj ET
+0.12 0.15 0.19 rg BT /F2 11 Tf 46 721 Td (50. How do you determine whether brackets are balanced?) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 706 Td (Use a stack to track expected closing brackets. Each closing bracket must match the top,) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 691 Td (and the stack must end empty. "{[\(\)]}" returns true and "\([\)]" returns false. This version) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 676 Td (expects bracket-only input.) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 661 Td (static boolean isBalanced\(String text\) {) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 650 Td (    Deque<Character> expected = new ArrayDeque<>\(\);) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 639 Td (    for \(int i = 0; i < text.length\(\); i++\) {) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 628 Td (        char ch = text.charAt\(i\);) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 617 Td (        switch \(ch\) {) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 606 Td (            case '\(':) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 595 Td (                expected.push\('\)'\);) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 584 Td (                break;) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 573 Td (            case '[':) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 562 Td (                expected.push\(']'\);) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 551 Td (                break;) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 540 Td (            case '{':) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 529 Td (                expected.push\('}'\);) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 518 Td (                break;) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 507 Td (            default:) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 496 Td (                if \(expected.isEmpty\(\) || expected.pop\(\) != ch\) {) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 485 Td (                    return false;) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 474 Td (                }) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 463 Td (        }) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 452 Td (    }) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 441 Td (    return expected.isEmpty\(\);) Tj ET
+0.12 0.15 0.19 rg BT /F3 9 Tf 56 430 Td (}) Tj ET
+0.12 0.15 0.19 rg BT /F1 11 Tf 46 419 Td (O\(n\) time and O\(n\) space.) Tj ET
+endstream
+endobj
+xref
+0 24
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000170 00000 n 
+0000000240 00000 n 
+0000000315 00000 n 
+0000000383 00000 n 
+0000000529 00000 n 
+0000004845 00000 n 
+0000004991 00000 n 
+0000009513 00000 n 
+0000009661 00000 n 
+0000013925 00000 n 
+0000014073 00000 n 
+0000018504 00000 n 
+0000018652 00000 n 
+0000022685 00000 n 
+0000022833 00000 n 
+0000026042 00000 n 
+0000026190 00000 n 
+0000030318 00000 n 
+0000030466 00000 n 
+0000033829 00000 n 
+0000033977 00000 n 
+trailer
+<< /Size 24 /Root 1 0 R >>
+startxref
+36434
+%%EOF
